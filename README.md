@@ -11,6 +11,5 @@ O curso para todos os membros é **Licenciatura em Engenharia Informática (LEI)
 | N.º | Nome | Curso |
 |:---:|:---:|:---:|
 | 123278 | Diogo Carvalho | LEI |
-| | | LEI |
-| | | LEI |
-| | | LEI |
+| 123299 | Igor Batista | LEI |
+| 122628 | Tomas Salvador | LEI |
